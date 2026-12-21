@@ -1,5 +1,7 @@
 # AgentMux media
 
+Part of [AgentMux](https://agentmux.ai), the open-source software factory for people and agents.
+
 The AgentMux YouTube series and its sources: scripts, narration text, storyboards, the render pipeline, and the finished renders. YouTube is where people watch; this repository is where the videos are made and kept.
 
 ## Layout
